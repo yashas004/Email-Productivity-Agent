@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "sender": "alice@acme.com",
+    "subject": "Project Apollo — status update",
+    "timestamp": "2025-11-01T09:15:00",
+    "body": "Hi team, here's the status update: we completed module A. Can someone take ownership of integration testing and provide ETA by next Wednesday? Thanks, Alice."
+  },
+  {
+    "id": "2",
+    "sender": "events@newsletter.com",
+    "subject": "Top Tech Events This Month",
+    "timestamp": "2025-11-02T12:00:00",
+    "body": "Your monthly digest: conferences, webinars, and meetups near you. Subscribe to premium for ad-free content."
+  },
+  {
+    "id": "3",
+    "sender": "unknown@spammy.ru",
+    "subject": "You won a prize! Click now",
+    "timestamp": "2025-11-03T02:45:00",
+    "body": "Congratulations! You've been selected. Click the link to claim your reward."
+  },
+  {
+    "id": "4",
+    "sender": "bob@client.com",
+    "subject": "Quick question about invoice",
+    "timestamp": "2025-11-04T10:30:00",
+    "body": "Hi — I noticed a charge on invoice #1234. Can you confirm what this covers and send an updated invoice by Friday?"
+  },
+  {
+    "id": "5",
+    "sender": "carol@company.com",
+    "subject": "Meeting request: Q4 planning",
+    "timestamp": "2025-11-05T14:00:00",
+    "body": "Can you join a 30-minute meeting next Monday at 10am to plan Q4 deliverables? Please confirm availability and share any topics you'd like to add to the agenda."
+  },
+  {
+    "id": "6",
+    "sender": "devops@acme.com",
+    "subject": "Scheduled maintenance notice",
+    "timestamp": "2025-11-06T07:00:00",
+    "body": "Heads up: we'll perform maintenance on Nov 10 between 01:00-03:00 UTC. Services may be intermittently unavailable."
+  },
+  {
+    "id": "7",
+    "sender": "recruiting@company.com",
+    "subject": "Interview invitation",
+    "timestamp": "2025-11-07T16:45:00",
+    "body": "We'd like to schedule a 45-minute interview. Are you available next Tuesday afternoon? Please reply with times that work."
+  },
+  {
+    "id": "8",
+    "sender": "updates@project.org",
+    "subject": "Weekly Project Digest",
+    "timestamp": "2025-11-08T08:00:00",
+    "body": "This week we merged feature X and fixed bug Y. No immediate actions required."
+  },
+  {
+    "id": "9",
+    "sender": "ceo@company.com",
+    "subject": "Action required: budget approval",
+    "timestamp": "2025-11-09T11:20:00",
+    "body": "Please review the attached budget and approve or send feedback by end of week."
+  },
+  {
+    "id": "10",
+    "sender": "friend@example.com",
+    "subject": "Lunch this week?",
+    "timestamp": "2025-11-10T09:00:00",
+    "body": "Are you free for lunch on Thursday? Let me know what time works for you."
+  },
+  {
+    "id": "11",
+    "sender": "alerts@bank.com",
+    "subject": "Unusual activity noticed",
+    "timestamp": "2025-11-11T03:10:00",
+    "body": "We noticed a login from a new device. If this wasn't you, follow the steps to secure your account."
+  },
+  {
+    "id": "12",
+    "sender": "partner@vendor.com",
+    "subject": "Delivery confirmation and next steps",
+    "timestamp": "2025-11-12T15:30:00",
+    "body": "Shipment delivered. Please confirm receipt and let us know if you need any additional materials."
+  }
+]

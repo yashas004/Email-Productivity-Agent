@@ -1,0 +1,5 @@
+{
+  "categorization": "Categorize emails into: Important, Newsletter, Spam, To-Do. To-Do emails must include a direct request requiring user action.",
+  "action_extraction": "Extract tasks from the email. Respond in JSON array of objects: [{ \"task\": \"...\", \"deadline\": \"...\" }]. If no tasks, return an empty array.",
+  "auto_reply": "When drafting a reply, use a polite, concise tone. If email is a meeting request, ask for an agenda. If the email requests action, acknowledge and propose next steps. Output a JSON object: { \"subject\": \"...\", \"body\": \"...\", \"suggested_followups\": [\"...\"] }."
+}

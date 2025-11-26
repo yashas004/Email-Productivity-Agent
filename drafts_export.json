@@ -1,0 +1,122 @@
+[
+  {
+    "id": "12",
+    "sender": "partner@vendor.com",
+    "subject": "Delivery confirmation and next steps",
+    "draft": {
+      "subject": "Re: Subject: Delivery confirmation and next ",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "11",
+    "sender": "alerts@bank.com",
+    "subject": "Unusual activity noticed",
+    "draft": {
+      "subject": "Re: Subject: Unusual activity noticed",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "10",
+    "sender": "friend@example.com",
+    "subject": "Lunch this week?",
+    "draft": {
+      "subject": "Re: Subject: Lunch this week?",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "9",
+    "sender": "ceo@company.com",
+    "subject": "Action required: budget approval",
+    "draft": {
+      "subject": "Re: Subject: Action required: budget approva",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "8",
+    "sender": "updates@project.org",
+    "subject": "Weekly Project Digest",
+    "draft": {
+      "subject": "Re: Subject: Weekly Project Digest",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "7",
+    "sender": "recruiting@company.com",
+    "subject": "Interview invitation",
+    "draft": {
+      "subject": "Re: Subject: Interview invitation",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "6",
+    "sender": "devops@acme.com",
+    "subject": "Scheduled maintenance notice",
+    "draft": {
+      "subject": "Re: Subject: Scheduled maintenance notice",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "5",
+    "sender": "carol@company.com",
+    "subject": "Meeting request: Q4 planning",
+    "draft": {
+      "subject": "Re: Subject: Meeting request: Q4 planning",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "4",
+    "sender": "bob@client.com",
+    "subject": "Quick question about invoice",
+    "draft": {
+      "subject": "Re: Subject: Quick question about invoice",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "3",
+    "sender": "unknown@spammy.ru",
+    "subject": "You won a prize! Click now",
+    "draft": {
+      "subject": "Re: Subject: You won a prize! Click now",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "2",
+    "sender": "events@newsletter.com",
+    "subject": "Top Tech Events This Month",
+    "draft": {
+      "subject": "Re: Subject: Top Tech Events This Month",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  },
+  {
+    "id": "1",
+    "sender": "alice@acme.com",
+    "subject": "Project Apollo \u2014 status update",
+    "draft": {
+      "subject": "Re: Subject: Project Apollo \u2014 status update",
+      "body": "Thanks for the message. I'll follow up shortly with details.",
+      "suggested_followups": []
+    }
+  }
+]
